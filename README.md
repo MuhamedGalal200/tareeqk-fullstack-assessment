@@ -28,26 +28,44 @@ tareeqk-assessment/
 
 ##  Features Implemented
 
-- [x] Laravel API with endpoints:
+### Backend (Laravel)
+- [x] API endpoints:
   - `POST /api/requests` — Create towing request
-  - `GET /api/requests` — List all requests
+  - `GET /api/requests` — List all requests (paginated)
+  - `GET /api/myRequests` — View all requests submitted by a customer (**Bonus Feature**)
   - `PUT /api/requests/{id}/assign` — Assign request
   - `POST /api/login` and `POST /api/register`
-- [x] Web App:
-  - Login & Register
-  - Submit towing request with location via map
-- [x] Mobile App:
-  - List all requests
-  - Accept request
-  - Open location in Google Maps
-- [x] Bonus:
-  -  Map integration (Leaflet & Google Maps)
-  -  Simple Auth
-  -  Responsive web design
-  -  Real-time updates (polling)
-  -  Full Readme included
+- [x] Clean API responses using `TowingRequestResource`
+- [x] Validation consistency and robust assignment logic
+- [x] Scalable list endpoint with pagination
+
+### Web App (Customer)
+- [x] Submit towing request form
+- [x] Responsive UI
+- [x] Success feedback
+- [x] **View My Requests** — customers can see all their submitted requests via API
+- [x] **Notifications** — Toast notifications for successful request submission and login events
+- [x] Authentication flow implemented (simple token-based)
+
+### Mobile App (Driver)
+- [x] View list of towing requests
+- [x] Accept request
+- [x] Open location in Google Maps
+- [x] Feedback notifications when requests are accepted (loading, success)
+- [x] Improved UI/UX, responsive design
+- [x] Pull-to-refresh functionality
+
+### Bonus / Improvements
+- [x] Map integration (Leaflet for web & Google Maps for mobile)
+- [x] Real-time updates using polling
+- [x] Responsive web design (works on desktop & mobile)
+- [x] Full modular and clean code
+- [x] Enhanced UI/UX for forms, cards, and navigation
+- [x] Toast notifications across web & mobile
+- [x] View My Requests API for better user experience
 
 ---
+
 
 ##  How to Run
 
